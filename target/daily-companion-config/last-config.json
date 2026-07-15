@@ -1,0 +1,26 @@
+{
+  "tasks": [],
+  "aiProviders": [],
+  "activeAiProviderIndex": 0,
+  "remindIntervalSeconds": 30,
+  "remindEnabled": true,
+  "repeatRemind": false,
+  "repeatRemindIntervalSec": 5,
+  "soundPreset": "SOFT_CHIME",
+  "backgroundImagePath": "C:\\Users\\52867\\Desktop\\背景图.jpg",
+  "voiceEnabled": true,
+  "voiceName": "Microsoft Huihui Desktop",
+  "voiceRate": -1,
+  "voiceVolume": 100,
+  "mascotEnabled": true,
+  "mascotSize": 128,
+  "activeChatId": "c1f328bb",
+  "chatSessions": {
+    "c1f328bb": {
+      "id": "c1f328bb",
+      "title": "新对话",
+      "messages": [],
+      "createdAt": "2026-07-15T15:49:57.357257300"
+    }
+  }
+}
